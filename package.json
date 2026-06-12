@@ -1,0 +1,33 @@
+{
+  "name": "agent-sanity",
+  "version": "1.0.0",
+  "description": "Validation and testing framework for AI agent outputs. Catch hallucinations and verify task completion.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agent-sanity": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --config jest.config.js",
+    "start": "node dist/cli.js"
+  },
+  "keywords": ["ai", "agents", "testing", "validation", "llm", "hallucination"],
+  "license": "MIT",
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^12.1.0",
+    "cli-table3": "^0.6.5",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.11",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.2"
+  }
+}
